@@ -1,0 +1,20 @@
+--- a/data/layouts/difficulty-selector.ui
++++ b/data/layouts/difficulty-selector.ui
+@@ -9,6 +9,8 @@
+         <property name="margin-top">8</property>
+         <property name="margin-bottom">8</property>
+         <child>
++            <object class="AdwPreferencesGroup">
++                <child>
+             <object class="GtkStack" id="stack">
+                 <child>
+                     <object class="GtkStackPage">
+@@ -104,6 +106,8 @@
+                     </object>
+                 </child>
+             </object>
++                </child>
++            </object>
+         </child>
+     </template>
+ </interface>
